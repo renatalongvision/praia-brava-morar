@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Praia Brava · Morar onde o litoral decidiu não se repetir | Thiago Gonçalves</title>
+<meta name="description" content="Os endereços frente-mar da Praia Brava: 3km de natureza preservada, arquitetura assinada e hospitalidade de luxo. Agende uma curadoria privada com Thiago Gonçalves.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B1722; --navy2:#11212F; --gold:#C6A15B; --gold-soft:#E4CE9E;
+    --cream:#F6F2EA; --grey:#94A0AC; --line:rgba(198,161,91,.20);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--cream);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.08;letter-spacing:.4px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  .eyebrow{font-size:11.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:600}
+  a{color:inherit;text-decoration:none}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--navy);font-weight:600;
+    padding:16px 34px;border-radius:1px;font-size:13.5px;letter-spacing:1px;text-transform:uppercase;transition:.3s;border:1px solid var(--gold)}
+  .btn:hover{background:transparent;color:var(--gold)}
+  .btn-line{background:transparent;color:var(--cream);border:1px solid rgba(246,242,234,.3)}
+  .btn-line:hover{border-color:var(--gold);color:var(--gold)}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:60;transition:.4s;padding:8px 0}
+  nav.scrolled{background:rgba(11,23,34,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;letter-spacing:1.5px}
+  .logo span{color:var(--gold)}
+  .nav-links{display:flex;gap:34px;font-size:13px;letter-spacing:.5px;color:#cbd4dc}
+  .nav-links a:hover{color:var(--gold)}
+  nav .btn{padding:11px 24px;font-size:11px}
+  @media(max-width:880px){.nav-links{display:none}}
+
+  /* HERO */
+  .hero{position:relative;height:100vh;min-height:660px;display:flex;align-items:flex-end;
+    background:
+      linear-gradient(180deg,rgba(11,23,34,.55) 0%,rgba(11,23,34,.25) 40%,rgba(11,23,34,.92) 100%),
+      url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;}
+  .hero .wrap{position:relative;z-index:2;padding-bottom:90px}
+  .hero h1{font-size:clamp(44px,7.5vw,92px);color:#fff;max-width:14ch;margin:20px 0 26px;font-weight:400}
+  .hero h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero p{font-size:clamp(16px,1.7vw,20px);color:#dde4ea;max-width:560px;font-weight:300}
+  .hero-cta{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap}
+  .v-side{position:absolute;right:34px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;
+    font-size:11px;letter-spacing:4px;text-transform:uppercase;color:rgba(246,242,234,.5);z-index:2}
+
+  section{padding:110px 0;position:relative}
+  .sec-head{max-width:760px;margin-bottom:60px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head h2{font-size:clamp(34px,5vw,58px);margin:16px 0 18px;color:#fff;font-weight:400}
+  .sec-head h2 em{font-style:italic;color:var(--gold-soft)}
+  .sec-head p{color:#c3cdd5;font-weight:300;font-size:18px}
+  .rule{width:54px;height:1px;background:var(--gold);margin:0 0 4px}
+  .center .rule{margin:0 auto 4px}
+
+  /* TERRITÓRIO split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .split .img{height:540px;background-size:cover;background-position:center;border-radius:3px;position:relative}
+  .split .img::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(11,23,34,.15),rgba(11,23,34,.45));border-radius:3px}
+  .split h2{font-size:clamp(32px,4.4vw,50px);color:#fff;font-weight:400;margin:14px 0 22px;line-height:1.1}
+  .split h2 em{font-style:italic;color:var(--gold-soft)}
+  .split p{color:#c3cdd5;font-weight:300;margin-bottom:18px}
+  .stat-row{display:flex;gap:40px;margin-top:30px;border-top:1px solid var(--line);padding-top:26px}
+  .stat-row .st b{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--gold);display:block;line-height:1}
+  .stat-row .st span{font-size:12.5px;color:var(--grey);letter-spacing:.5px}
+  @media(max-width:880px){.split{grid-template-columns:1fr;gap:36px}.split .img{height:340px}}
+
+  /* ASSINATURA cards */
+  .signature{background:linear-gradient(180deg,#0a141d,#0d1925)}
+  .sig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .sig{position:relative;height:420px;border-radius:3px;overflow:hidden;background-size:cover;background-position:center}
+  .sig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,23,34,.1) 30%,rgba(11,23,34,.92))}
+  .sig .cap{position:absolute;bottom:0;left:0;right:0;padding:30px 26px;z-index:2}
+  .sig .cap .k{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+  .sig .cap h3{font-size:26px;color:#fff;font-weight:500;margin:6px 0 6px}
+  .sig .cap p{font-size:13.5px;color:#c3cdd5;font-weight:300}
+  @media(max-width:880px){.sig-grid{grid-template-columns:1fr}.sig{height:360px}}
+
+  /* ENDEREÇOS */
+  .addr{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  .a-card{background:var(--navy2);border:1px solid var(--line);border-radius:3px;overflow:hidden;transition:.35s;display:flex;flex-direction:column}
+  .a-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+  .a-card .ph{height:240px;background-size:cover;background-position:center;position:relative}
+  .a-card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,23,34,.05),rgba(11,23,34,.5))}
+  .a-card .ph .badge{position:absolute;top:16px;left:16px;z-index:2;background:rgba(11,23,34,.7);backdrop-filter:blur(4px);
+    color:var(--gold-soft);font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;padding:6px 12px;border:1px solid var(--line)}
+  .a-card .body{padding:26px 28px 30px}
+  .a-card .body .zone{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+  .a-card .body h3{font-size:27px;color:#fff;font-weight:500;margin:6px 0 4px}
+  .a-card .body .arch{font-size:13px;color:var(--grey);margin-bottom:14px}
+  .a-card .body p{font-size:14.5px;color:#c3cdd5;font-weight:300}
+  .a-card .body .meta{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:13px}
+  .a-card .body .meta b{color:var(--gold-soft);font-weight:500}
+  @media(max-width:760px){.addr{grid-template-columns:1fr}}
+
+  /* LIFESTYLE band */
+  .life{position:relative;text-align:center;
+    background:linear-gradient(rgba(11,23,34,.72),rgba(11,23,34,.72)),
+    url('https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=2000&q=80') center/cover fixed no-repeat;}
+  .life blockquote{max-width:840px;margin:0 auto;font-family:'Cormorant Garamond',serif;font-style:italic;
+    font-size:clamp(28px,4.2vw,46px);color:#fff;font-weight:400;line-height:1.25}
+  .life blockquote em{color:var(--gold-soft)}
+  .life .src{margin-top:26px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+
+  /* PATRIMÔNIO */
+  .pat{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+  .pat h2{font-size:clamp(30px,4.2vw,46px);color:#fff;font-weight:400;margin:14px 0 20px}
+  .pat h2 em{font-style:italic;color:var(--gold-soft)}
+  .pat p{color:#c3cdd5;font-weight:300;margin-bottom:16px}
+  .pat .img{height:480px;background-size:cover;background-position:center;border-radius:3px}
+  @media(max-width:880px){.pat{grid-template-columns:1fr;gap:34px}.pat .img{height:320px;order:-1}}
+
+  /* CURADORIA */
+  .cur{position:relative;text-align:center;
+    background:linear-gradient(rgba(11,23,34,.80),rgba(11,23,34,.88)),
+    url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;}
+  .cur h2{font-size:clamp(34px,5.2vw,62px);color:#fff;font-weight:400;max-width:16ch;margin:18px auto 22px}
+  .cur h2 em{font-style:italic;color:var(--gold-soft)}
+  .cur p{color:#dde4ea;max-width:580px;margin:0 auto 38px;font-weight:300;font-size:18px}
+  .cur .micro{margin-top:22px;font-size:12.5px;color:var(--grey);letter-spacing:.5px}
+
+  footer{border-top:1px solid var(--line);padding:60px 0 44px;background:#08111a}
+  .foot-flex{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .foot-flex .col h4{font-family:'Cormorant Garamond',serif;font-size:21px;margin-bottom:8px}
+  .foot-flex .col p,.foot-flex .col a{color:var(--grey);font-size:14px;display:block;margin-bottom:5px}
+  .foot-flex .col a:hover{color:var(--gold)}
+  .disclaimer{margin-top:42px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:#5d6772;font-weight:300;max-width:900px;line-height:1.7}
+
+  .reveal{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <div class="logo">Thiago Gonçalves<span>.</span></div>
+    <div class="nav-links">
+      <a href="#territorio">O território</a>
+      <a href="#assinatura">A assinatura</a>
+      <a href="#enderecos">Os endereços</a>
+      <a href="#patrimonio">Patrimônio</a>
+    </div>
+    <a href="#curadoria" class="btn">Curadoria privada</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <span class="v-side">Praia Brava · Itajaí SC</span>
+  <div class="wrap">
+    <div class="eyebrow">Frente-mar · Praia Brava</div>
+    <h1>Morar onde o litoral decidiu <em>não se repetir.</em></h1>
+    <p>Três quilômetros de mar aberto, costões e Mata Atlântica preservada. Enquanto o litoral catarinense se verticalizou, a Brava guardou o que não se constrói duas vezes: espaço, natureza e silêncio.</p>
+    <div class="hero-cta">
+      <a href="#curadoria" class="btn">Agendar curadoria privada</a>
+      <a href="#enderecos" class="btn-line btn">Ver os endereços</a>
+    </div>
+  </div>
+</header>
+
+<!-- TERRITÓRIO -->
+<section id="territorio">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="rule"></div>
+      <div class="eyebrow">O território</div>
+      <h2>Um litoral que cresceu <em>diferente</em> de todo o resto.</h2>
+      <p>A Praia Brava ocupa uma posição rara em Santa Catarina: emoldurada por falésias e mata nativa, entre Itajaí e Balneário Camboriú, manteve um ritmo de ocupação mais controlado.</p>
+      <p>Menos adensamento, mais natureza preservada e uma vizinhança que se sofisticou rápido. Hoje a região concentra os lançamentos mais ambiciosos do litoral brasileiro, com arquitetos internacionais e conceitos de hospitalidade de luxo.</p>
+      <div class="stat-row">
+        <div class="st"><b>3 km</b><span>de praia preservada</span></div>
+        <div class="st"><b>2</b><span>polos ao lado:<br>Itajaí e BC</span></div>
+        <div class="st"><b>6★</b><span>hospitalidade<br>chegando à Brava</span></div>
+      </div>
+    </div>
+    <div class="img reveal" style="background-image:url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1400&q=80')"></div>
+  </div>
+</section>
+
+<!-- ASSINATURA -->
+<section id="assinatura" class="signature">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="rule"></div>
+      <div class="eyebrow">A assinatura</div>
+      <h2>Os nomes que <em>assinam</em> a nova Brava.</h2>
+      <p>Não é mais um litoral de prédios. É um endereço onde marcas globais de arquitetura, paisagismo e hospitalidade decidiram deixar sua assinatura.</p>
+    </div>
+    <div class="sig-grid">
+      <div class="sig reveal" style="background-image:url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80')">
+        <div class="cap"><div class="k">Arquitetura</div><h3>Foster + Partners</h3><p>O masterplan de Norman Foster para o Tempo by Müze: 8 torres na Brava Norte, com o Hotel Emiliano 6★.</p></div>
+      </div>
+      <div class="sig reveal" style="background-image:url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=80')">
+        <div class="cap"><div class="k">Paisagismo</div><h3>Burle Marx</h3><p>A Reserva Japandi dentro de 18.000m² de Mata Atlântica, 13.000m² preservados, a 500m do mar.</p></div>
+      </div>
+      <div class="sig reveal" style="background-image:url('https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=1000&q=80')">
+        <div class="cap"><div class="k">Hospitalidade</div><h3>Emiliano 6★</h3><p>O conceito de hotelaria de luxo que redefine o padrão de serviço residencial na orla da Brava.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENDEREÇOS -->
+<section id="enderecos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="rule"></div>
+      <div class="eyebrow">Os endereços</div>
+      <h2>Seis maneiras de morar <em>frente ao mar.</em></h2>
+      <p>Uma seleção dos lançamentos das zonas Frente Mar e Quadra Mar da Praia Brava. Cada um com sua assinatura, sua planta e sua vista.</p>
+    </div>
+    <div class="addr">
+      <div class="a-card reveal">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1100&q=80')"><span class="badge">Lançamento 2026</span></div>
+        <div class="body"><div class="zone">Frente Mar</div><h3>Tempo by Müze</h3><div class="arch">Foster + Partners · Hotel Emiliano 6★</div>
+          <p>8 torres na Brava Norte, 7 residenciais e 1 do hotel. Apartamentos de 400 a 800m², coberturas até 1.200m².</p>
+          <div class="meta"><span>400–1.200 m²</span><span><b>Sob consulta</b></span></div></div>
+      </div>
+      <div class="a-card reveal">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1100&q=80')"><span class="badge">Pré-lançamento</span></div>
+        <div class="body"><div class="zone">Frente Mar</div><h3>Jade Ocean</h3><div class="arch">HBM + WZ Empreendimentos</div>
+          <p>Frente-mar absoluto. Apenas 9 unidades exclusivas em 8 andares, com penthouses de vista eterna para o oceano.</p>
+          <div class="meta"><span>128–251 m²</span><span><b>Entrega 12/2028</b></span></div></div>
+      </div>
+      <div class="a-card reveal">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=80')"><span class="badge">Pré-lançamento</span></div>
+        <div class="body"><div class="zone">Até 500m do mar</div><h3>Reserva Japandi</h3><div class="arch">LD Horizon · Paisagismo Burle Marx</div>
+          <p>Dentro de uma reserva de Mata Atlântica. 18.000m² de terreno, 13.000m² preservados, a 500m do mar.</p>
+          <div class="meta"><span>139–432 m²</span><span><b>A partir de R$ 3M</b></span></div></div>
+      </div>
+      <div class="a-card reveal">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=80')"><span class="badge">Lançamento</span></div>
+        <div class="body"><div class="zone">Av. Osvaldo Reis</div><h3>Brava Riserva</h3><div class="arch">Clarus Construtora · Conceito biofílico</div>
+          <p>Natureza como protagonista. 33 pavimentos, 162 unidades, sacada integrada e churrasqueira a carvão em todas as plantas.</p>
+          <div class="meta"><span>90–131 m²</span><span><b>Sob consulta</b></span></div></div>
+      </div>
+      <div class="a-card reveal">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=80')"><span class="badge">Lançamento</span></div>
+        <div class="body"><div class="zone">Quadra Mar</div><h3>Malbec</h3><div class="arch">ABF &amp; Vaccaro</div>
+          <p>A 60 metros do mar, no canto sul da Brava. Unidades com 3 suítes, opções garden e cobertura.</p>
+          <div class="meta"><span>151–271 m²</span><span><b>R$ 25.000/m²</b></span></div></div>
+      </div>
+      <div class="a-card reveal">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1100&q=80')"><span class="badge">Lançamento</span></div>
+        <div class="body"><div class="zone">Até 500m do mar</div><h3>NEOS</h3><div class="arch">Max Realiza</div>
+          <p>2 torres, 25 pavimentos, 4 apartamentos por andar e mais de 3.000m² de lazer. Em frente ao Brava Mall.</p>
+          <div class="meta"><span>4 aptos/andar</span><span><b>Sob consulta</b></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE -->
+<section class="life">
+  <div class="wrap reveal">
+    <blockquote>Há endereços que valorizam. E há endereços onde a <em>vida</em> acontece diferente. A Brava é dos dois tipos.</blockquote>
+    <div class="src">Praia Brava · Itajaí SC</div>
+  </div>
+</section>
+
+<!-- PATRIMÔNIO -->
+<section id="patrimonio">
+  <div class="wrap pat">
+    <div class="reveal">
+      <div class="rule"></div>
+      <div class="eyebrow">Patrimônio</div>
+      <h2>Um lar que também <em>protege</em> o que você construiu.</h2>
+      <p>Morar na Brava não exige escolher entre estilo de vida e decisão patrimonial. A escassez de frente-mar preservado é o que sustenta o valor desses endereços ao longo do tempo.</p>
+      <p>Quando se compra no momento certo do ciclo, a valorização deixa de ser o motivo da compra e passa a ser a consequência natural dela. Discreta, mas real.</p>
+      <a href="#curadoria" class="btn" style="margin-top:14px">Conhecer os endereços</a>
+    </div>
+    <div class="img reveal" style="background-image:url('https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1300&q=80')"></div>
+  </div>
+</section>
+
+<!-- CURADORIA -->
+<section id="curadoria" class="cur">
+  <div class="wrap reveal">
+    <div class="eyebrow">Curadoria privada</div>
+    <h2>Vamos encontrar o <em>seu</em> endereço na Brava.</h2>
+    <p>Mais do que mostrar apartamentos, faço a curadoria do endereço certo para o seu momento: planta, vista, posição solar, assinatura e vizinhança. Em uma conversa reservada, sem pressa.</p>
+    <a href="https://wa.me/5547996013000?text=Quero%20agendar%20uma%20curadoria%20privada%20na%20Praia%20Brava" class="btn">Agendar pelo WhatsApp · (47) 9.9601-3000</a>
+    <div class="micro">Atendimento exclusivo · Praia Brava, Itajaí – SC</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-flex">
+      <div class="col">
+        <h4>Thiago Gonçalves</h4>
+        <p>Corretor de Imóveis · Especialista em Alto Padrão</p>
+        <p>Pós em Neurociências &amp; Comportamento</p>
+      </div>
+      <div class="col">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5547996013000">WhatsApp: (47) 9.9601-3000</a>
+        <a href="mailto:timehomeinvest@gmail.com">timehomeinvest@gmail.com</a>
+        <p>Praia Brava, Itajaí – SC</p>
+      </div>
+      <div class="col">
+        <h4>Território &amp; Valorização</h4>
+        <p>Curadoria dos endereços frente-mar</p>
+        <p>Atualizado em junho de 2026</p>
+      </div>
+    </div>
+    <p class="disclaimer">As imagens desta página são de caráter ilustrativo e referem-se ao estilo de vida da região. Plantas, metragens, prazos de entrega e condições comerciais são informados pelas respectivas incorporadoras e estão sujeitos a alteração. Imagens meramente ilustrativas não substituem os materiais oficiais de cada empreendimento.</p>
+  </div>
+</footer>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',scrollY>40)});
+</script>
+</body>
+</html>
